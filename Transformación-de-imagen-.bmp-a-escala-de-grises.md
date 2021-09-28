@@ -2,9 +2,13 @@ Este programa convierte una imagen .bmp a una imagen .bmp en escala de grises co
 Copia el mismo encabezado de la imagen original y además nos arroja los datos para poder hacer un histograma de la imagen. 
 
 Se usó la siguiente imagen
+
+
 ![Imagen original](https://raw.githubusercontent.com/AsielTrejo/Act2_1_Multiprocesadores/main/4.bmp)
 
 Y esta es su transformación
+
+
 ![Resultado de transformacion](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Result.png?raw=true)
 
 Los siguientes son los resultados
