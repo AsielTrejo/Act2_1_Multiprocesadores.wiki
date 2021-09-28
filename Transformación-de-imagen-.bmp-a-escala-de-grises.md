@@ -1,6 +1,10 @@
 Este programa convierte una imagen .bmp a una imagen .bmp en escala de grises con cierta ponderación establecidas. 
 Copia el mismo encabezado de la imagen original y además nos arroja los datos para poder hacer un histograma de la imagen. 
 
+Al ejecutarlo, imprime en terminal el largo y ancho de la imagen junto con los valores del histograma, lo cual todo puede ser redireccionado hacia un documento.txt. Ejemplo ./a.out > hist.txt
+
+![Medidas](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Medidas.png?raw=true)
+
 Se usó la siguiente imagen
 
 
@@ -24,4 +28,6 @@ Los siguientes son los resultados de histogramas por color
 Histograma completo incluyendo el gris
 
 ![Histograma completo](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Histogram.png?raw=true)
+
+
 
