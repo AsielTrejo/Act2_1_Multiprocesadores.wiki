@@ -11,7 +11,7 @@ Y esta es su transformación
 
 ![Resultado de transformacion](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Result.png?raw=true)
 
-Los siguientes son los resultados
+Los siguientes son los resultados de histogramas por color
 
 ![Histograma en escala de grises](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Gray.png?raw=true)
 
@@ -20,4 +20,8 @@ Los siguientes son los resultados
 ![Histograma del rojo](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Red.png?raw=true)
 
 ![Histograma del verde](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Green.png?raw=true)
+
+Histograma completo incluyendo el gris
+
+![Histograma completo](https://github.com/AsielTrejo/Act2_1_Multiprocesadores/blob/main/Histogram.png?raw=true)
 
